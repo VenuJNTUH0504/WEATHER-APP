@@ -1,0 +1,6 @@
+requests
+colorama
+python-dotenv
+fastapi
+uvicorn
+tk
